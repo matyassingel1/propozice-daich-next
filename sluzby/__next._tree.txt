@@ -1,0 +1,2 @@
+:HL["/propozice-daich-next/_next/static/chunks/0u~pw0~6fyw2i.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"sluzby","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"tBjpau08L2onxX4-LSiH0"}
